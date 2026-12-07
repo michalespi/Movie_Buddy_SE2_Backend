@@ -9,6 +9,7 @@ const userSchema = new mongoose.Schema(
     email: { type: String, default: '' },
     password: { type: String, default: 'samplepassword' },
     favoriteMovies: [{ type: Number }],
+    bio: { type: String, default: '', maxlength: 280 },
     madeIn: { type: String, default: '' },
     job: { type: String, default: '' },
     into: { type: String, default: '' },

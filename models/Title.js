@@ -10,7 +10,8 @@ const titleSchema = new mongoose.Schema(
     duration: { type: Number, default: 0 },
     numOfSeasons: { type: Number, default: 0 },
     numOfEpisodes: { type: Number, default: 0 },
-    genre: { type: String, default: 'General' }
+    genre: { type: String, default: 'General' },
+    imdbRating: { type: Number, min: 0, max: 10 }
   },
   { timestamps: true }
 );
